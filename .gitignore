@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints
+
+# Downloaded data (scikit-learn caches California housing in ~/scikit_learn_data)
+data/
+
+# Documents are not kept in the repository
+*.pdf
+*.docx
+*.pptx
+
+# OS / editors
+.DS_Store
+.idea
+.vscode

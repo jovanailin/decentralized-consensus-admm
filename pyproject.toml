@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consensus-admm"
+version = "1.0.0"
+description = "Decentralized consensus ADMM (CADMM, DADMM, hybrid and preconditioned WHADMM) in NumPy, compared with DGD and EXTRA on distributed ridge, lasso and logistic regression"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scikit-learn", "matplotlib", "certifi"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+notebook = ["jupyter", "nbconvert"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
